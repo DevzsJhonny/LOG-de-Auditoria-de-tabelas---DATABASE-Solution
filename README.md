@@ -1,4 +1,4 @@
-# Oracle Database + APEX: Solução de Auditoria de Tabelas 🛡️
+# Solução de Auditoria de Tabelas 🛡️
 
 [![Database](https://img.shields.io/badge/Database-Oracle-red.svg)](https://www.oracle.com/database/)
 [![Oracle APEX](https://img.shields.io/badge/Platform-Oracle%20APEX-orange.svg)](https://apex.oracle.com/)
